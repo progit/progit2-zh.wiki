@@ -1,4 +1,4 @@
 Welcome to the progit2-zh wiki!
 
 翻译相关内容请直接查看：
-[TRANSLATION_NOTES](https://github.com/progit/progit2-zh/wiki/TRANSLATION_NOTES)
+[TRANSLATION_NOTES](https://github.com/progit/progit2-zh/blob/master/TRANSLATION_NOTES.asc)
