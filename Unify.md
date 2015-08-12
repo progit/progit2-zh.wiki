@@ -2,5 +2,7 @@
 
 1. 根据 TRANSLATION_NOTES 统一所有术语以及转义英文双引号。
 2. 统一所有 [NOTE] [WARNING] [IMPORTANT]。
-3. 中英文规范需要使用 https://github.com/huacnlee/auto-correct 处理。
+3. 中英文排版规范需要使用 https://github.com/huacnlee/auto-correct 处理。
 4. 修正专有名词，如 Github -> GitHub。
+5. 规范中英文标点符号的使用。
+6. 统一文件编码，确保使用 UTF-8。
